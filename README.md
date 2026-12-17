@@ -14,6 +14,12 @@ That was the part that caught me off guard. I already had an engine. But every t
 
 We narrowed the proposal to one experiment. Could we take the existing house measurements and models, build a first-person WebGPU prototype, and make the walk from the front entrance to the staircase feel convincing? That gave us a way to judge the idea before committing to a whole engine.
 
+| Unity · earlier build | WebGPU · running in Chrome |
+| --- | --- |
+| [![Unity view from the foyer entrance toward the staircase and landing window](docs/images/foyer-unity.png)](docs/images/foyer-unity.png) | [![WebGPU view of the same staircase and landing window from the foyer entrance](docs/images/foyer-webgpu.png)](docs/images/foyer-webgpu.png) |
+
+We placed the browser camera at the same spot as the Unity camera, facing the same direction with a 60° vertical field of view. Follow the stair rail up to the landing window to see how closely the spaces line up. The lighting and furnishings changed between builds. Click either image to inspect the full 1920 × 1080 capture.
+
 Once I could walk around, I realized I’d been describing the project as a viewer because that was the tool I thought I needed. What I wanted was the feeling I remembered from exploring *Myst* and *The Manhole*. I’ve never been inside the McCallister house. I know it through a camera that always cuts away. Now I could turn around, follow my curiosity and stay as long as I wanted.
 
 That changed what we built next. We worked on how movement felt, how light carried from room to room and what you could discover by interacting with the house. We also built [Mission Control](skills/ambitious-project/references/mission-control.md) so I could stop anywhere, leave feedback and come back to the same view to judge the result.
