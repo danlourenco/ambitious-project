@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ambitious Project"
+  short_description: "Build a first experience and improve it with evidence"
+  default_prompt: "Use $ambitious-project to turn my goal into a working first experience and verify the result."
