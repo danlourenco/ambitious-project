@@ -4,25 +4,21 @@ A shared skill for Codex and Claude Code that helps turn an open-ended idea into
 
 Inspired by Thomas Ricouard’s [Building a photorealistic browser game with GPT-6.3 Astra](https://developers.openai.com/blog/building-afterlight-with-astra), the story of Afterlight. The [skill](skills/ambitious-project/SKILL.md) adapts lessons from that project into a workflow for creative and technical work. The [Afterlight notes](skills/ambitious-project/references/afterlight.md) explain which ideas carried over.
 
-## What it helped build
+## How we ended up building a game engine
 
-The project that shaped this skill started with a wish. What would it feel like to explore the McCallister house from *Home Alone* at your own pace, lingering wherever the film would normally cut away?
+I asked Codex to read the Afterlight article and think about how its lessons might apply to a project of mine. I was already recreating the McCallister house from *Home Alone* in Unity.
 
-We used that question to guide an ongoing first-person WebGPU prototype. The project and the skill evolved together. Here are three examples of how the workflow influenced what we built.
+**Codex proposed that we build our own game engine for the browser.**
 
-### Walk through a doorway
+That was the part that caught me off guard. I already had an engine. But every time I wanted to see how a change felt, I had to wait for a Unity rebuild. What if we could use the work I’d already done on the house and walk through it in a browser while we were still making decisions?
 
-A still image of the polished floor looked convincing. Walking from the foyer into the living room exposed a problem. The reflection of the distant den windows disappeared halfway through the doorway. Checking the view before, during and after the crossing helped us fix the interruption. That experience became a general rule in the skill. Test the transition as well as the destination.
+We narrowed the proposal to one experiment. Could we take the existing house measurements and models, build a first-person WebGPU prototype, and make the walk from the front entrance to the staircase feel convincing? That gave us a way to judge the idea before committing to a whole engine.
 
-### Sit down in the den
+Once I could walk around, I realized I’d been describing the project as a viewer because that was the tool I thought I needed. What I wanted was the feeling I remembered from exploring *Myst* and *The Manhole*. I’ve never been inside the McCallister house. I know it through a camera that always cuts away. Now I could turn around, follow my curiosity and stay as long as I wanted.
 
-The den grew from a room to look at into a place to spend time. You can walk up to a chair, sit down, watch a clip on the CRT television and stand back up. Background music quiets when the TV plays. Testing the whole sequence brought camera framing, playback, audio and movement into one reviewable experience.
+That changed what we built next. We worked on how movement felt, how light carried from room to room and what you could discover by interacting with the house. We also built [Mission Control](skills/ambitious-project/references/mission-control.md) so I could stop anywhere, leave feedback and come back to the same view to judge the result.
 
-### Return to the exact spot that needs work
-
-We built an in-app feedback system called Mission Control. A note saves the screenshot, camera pose and lighting settings. A local worker can pick up related notes together, report progress and replay the saved views in Chrome on Apple Metal. The reviewer can jump back to the viewpoint without reloading, drag a divider between captures, request another pass or approve the result.
-
-That work informed the [Mission Control guidance](skills/ambitious-project/references/mission-control.md). One lesson matters especially for creative work. A screenshot difference tells you where something changed. Deciding whether it feels better still takes judgment.
+That back-and-forth is what I wanted to capture in this skill. Codex suggested a direction I hadn’t considered. Together we found a small enough experiment to try it. Trying it helped me explain what I’d wanted all along, and that changed the direction again.
 
 This repository contains the skill, templates, references and validation scenarios. The house prototype, its assets, media and local automation stay in the separate project.
 
