@@ -57,9 +57,13 @@ All 13 sections and the final recommendation are preserved. Private project iden
 
 </details>
 
-### And so we did.
+### My response
 
-I’d asked how far we could push browser graphics. I hadn’t expected Codex to propose building a game engine around a single house. By the time I reached the last line, I was ready to start.
+I’d asked how far we could push browser graphics. I hadn’t expected Codex to propose building a game engine around a single house. My reply ended with two words.
+
+> Let's cook.
+
+### And so we did.
 
 We chose the walk from the front entrance to the staircase as our first experiment. Here’s that view in both engines.
 
